@@ -19,7 +19,7 @@ Este projeto demonstra conceitos avançados de programação concorrente em Java
 
 ---
 
-### Estrutura do Código (`escalonamentoFila`)
+### Estrutura do Código
 
 O projeto está organizado no pacote `escalonamentoFila` com as seguintes classes:
 * **`EscalonamentoFila.java`**: Classe principal (`main`) que inicializa a fila partilhada, instancia e inicia as threads, e aguarda a conclusão do ciclo.
