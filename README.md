@@ -4,13 +4,13 @@ Um sistema desenvolvido em **Java** para simular o escalonamento e a execução 
 
 ---
 
-### 🚀 Sobre o Projeto
+### Sobre o Projeto
 
 Este projeto demonstra conceitos avançados de programação concorrente em Java. A aplicação utiliza uma fila segura para threads (`BlockingQueue`) onde uma thread produtora gera dinamicamente novos processos com tempos de execução aleatórios, enquanto uma thread consumidora simula o comportamento de uma CPU processando cada item em tempo real.
 
 ---
 
-### ✨ Funcionalidades Principais
+### Funcionalidades Principais
 
 * **Concorrência e Multithreading:** Execução simultânea e coordenada de múltiplas threads (`Thread` e `Runnable`).
 * **Padrão Produtor-Consumidor:** Utilização de `LinkedBlockingQueue` para gerir de forma segura a partilha de dados entre o gerador e a CPU sem condições de corrida.
@@ -19,7 +19,7 @@ Este projeto demonstra conceitos avançados de programação concorrente em Java
 
 ---
 
-### 🛠️ Estrutura do Código (`escalonamentoFila`)
+### Estrutura do Código (`escalonamentoFila`)
 
 O projeto está organizado no pacote `escalonamentoFila` com as seguintes classes:
 * **`EscalonamentoFila.java`**: Classe principal (`main`) que inicializa a fila partilhada, instancia e inicia as threads, e aguarda a conclusão do ciclo.
